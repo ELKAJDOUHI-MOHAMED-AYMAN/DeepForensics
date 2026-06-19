@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(dir:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(python run.py:*)",
+      "Bash(curl:*)",
+      "Bash(findstr:*)",
+      "Bash(ping:*)",
+      "Bash(tasklist:*)",
+      "Bash(python:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(taskkill:*)",
+      "Bash(npm run dev:*)"
+    ]
+  }
+}
